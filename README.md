@@ -9,4 +9,5 @@
 
 - **Жан-Поль Сартр — «I. Марксизм и экзистенциализм» (1960)** *(«Проблемы метода», введение к «Критике диалектического разума»)*
   - [Полный перевод на русский](sartre-marxism-and-existentialism-1960-ru.md)
+  - [Современная редакция с пояснениями терминов и сносками](sartre-marxism-and-existentialism-1960-modern-ru.md)
   - Оригинал (англ., пер. Х. Барнс): <https://www.marxists.org/reference/archive/sartre/works/critic/sartre1.htm>
